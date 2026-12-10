@@ -17,8 +17,8 @@ modules:
       - -DINSTALL_ICONS=ON
     sources:
       - type: archive
-        url: https://download.kde.org/stable/release-service/26.08.3/src/kjournald-26.08.3.tar.xz
-        sha256: 8796104c0ce9b3b15c2612d28cf5d1f148502cc87fedcb3f84ae82739e23b04f
+        url: https://download.kde.org/stable/release-service/26.12.0/src/kjournald-26.12.0.tar.xz
+        sha256: 4e37a0dc384bb828681fa20be50f46185c565e707b12ac7900826f907610a904
         x-checker-data:
           type: anitya
           project-id: 8763
